@@ -15,7 +15,13 @@ class Program
         double a = double.Parse(inA);
         double b = double.Parse(inB);
         
-        /* temporary: print input */
-        Console.WriteLine($"a={a}, b={b}");
+        /* Compute results */
+        double sum = a + b;
+        double average = (a+b) / 2;
+        
+        /* Print results (using concatenation) */
+        Console.WriteLine("\n(Using concatenation)");
+        Console.WriteLine("Sum: " + sum);
+        Console.WriteLine("Average: " + average);
     }
 }
