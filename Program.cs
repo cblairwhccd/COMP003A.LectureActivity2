@@ -28,5 +28,10 @@ class Program
         Console.WriteLine("\n(Using interpolation)");
         Console.WriteLine($"Sum: {sum}");
         Console.WriteLine($"Average: {average}");
+        
+        /* Compare inputs */
+        Console.WriteLine("\nComparisons:");
+        Console.WriteLine($"{a} == {b}: {a == b}");
+        Console.WriteLine($"{a} >= {b}: {a >= b}");
     }
 }
