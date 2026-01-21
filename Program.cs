@@ -23,5 +23,10 @@ class Program
         Console.WriteLine("\n(Using concatenation)");
         Console.WriteLine("Sum: " + sum);
         Console.WriteLine("Average: " + average);
+        
+        /* Print results (using interpolation) */
+        Console.WriteLine("\n(Using interpolation)");
+        Console.WriteLine($"Sum: {sum}");
+        Console.WriteLine($"Average: {average}");
     }
 }
